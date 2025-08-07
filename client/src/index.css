@@ -1,0 +1,179 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 4%);
+  --foreground: hsl(120, 100%, 50%);
+  --card: hsl(120, 50%, 3%);
+  --card-foreground: hsl(120, 100%, 50%);
+  --popover: hsl(0, 0%, 4%);
+  --popover-foreground: hsl(120, 100%, 50%);
+  --primary: hsl(120, 100%, 50%);
+  --primary-foreground: hsl(0, 0%, 4%);
+  --secondary: hsl(120, 50%, 20%);
+  --secondary-foreground: hsl(120, 100%, 50%);
+  --muted: hsl(120, 50%, 20%);
+  --muted-foreground: hsl(120, 50%, 40%);
+  --accent: hsl(120, 50%, 10%);
+  --accent-foreground: hsl(120, 100%, 50%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: hsl(120, 50%, 30%);
+  --input: hsl(120, 50%, 10%);
+  --ring: hsl(120, 100%, 50%);
+  --chart-1: hsl(120, 100%, 50%);
+  --chart-2: hsl(60, 100%, 50%);
+  --chart-3: hsl(0, 100%, 50%);
+  --chart-4: hsl(240, 100%, 50%);
+  --chart-5: hsl(300, 100%, 50%);
+  --sidebar: hsl(120, 50%, 3%);
+  --sidebar-foreground: hsl(120, 100%, 50%);
+  --sidebar-primary: hsl(120, 100%, 50%);
+  --sidebar-primary-foreground: hsl(0, 0%, 4%);
+  --sidebar-accent: hsl(120, 50%, 10%);
+  --sidebar-accent-foreground: hsl(120, 100%, 50%);
+  --sidebar-border: hsl(120, 50%, 30%);
+  --sidebar-ring: hsl(120, 100%, 50%);
+  --font-sans: 'Courier New', Monaco, Consolas, monospace;
+  --font-serif: Georgia, serif;
+  --font-mono: 'Courier New', Monaco, Consolas, monospace;
+  --radius: 0.375rem;
+  --shadow-2xs: 0px 0px 5px hsl(120, 100%, 50% / 0.3);
+  --shadow-xs: 0px 0px 5px hsl(120, 100%, 50% / 0.3);
+  --shadow-sm: 0px 0px 10px hsl(120, 100%, 50% / 0.5);
+  --shadow: 0px 0px 10px hsl(120, 100%, 50% / 0.5);
+  --shadow-md: 0px 0px 15px hsl(120, 100%, 50% / 0.6);
+  --shadow-lg: 0px 0px 20px hsl(120, 100%, 50% / 0.7);
+  --shadow-xl: 0px 0px 25px hsl(120, 100%, 50% / 0.8);
+  --shadow-2xl: 0px 0px 30px hsl(120, 100%, 50% / 0.9);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(0, 0%, 4%);
+  --foreground: hsl(120, 100%, 50%);
+  --card: hsl(120, 50%, 3%);
+  --card-foreground: hsl(120, 100%, 50%);
+  --popover: hsl(0, 0%, 4%);
+  --popover-foreground: hsl(120, 100%, 50%);
+  --primary: hsl(120, 100%, 50%);
+  --primary-foreground: hsl(0, 0%, 4%);
+  --secondary: hsl(120, 50%, 20%);
+  --secondary-foreground: hsl(120, 100%, 50%);
+  --muted: hsl(120, 50%, 20%);
+  --muted-foreground: hsl(120, 50%, 40%);
+  --accent: hsl(120, 50%, 10%);
+  --accent-foreground: hsl(120, 100%, 50%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: hsl(120, 50%, 30%);
+  --input: hsl(120, 50%, 10%);
+  --ring: hsl(120, 100%, 50%);
+  --chart-1: hsl(120, 100%, 50%);
+  --chart-2: hsl(60, 100%, 50%);
+  --chart-3: hsl(0, 100%, 50%);
+  --chart-4: hsl(240, 100%, 50%);
+  --chart-5: hsl(300, 100%, 50%);
+  --sidebar: hsl(120, 50%, 3%);
+  --sidebar-foreground: hsl(120, 100%, 50%);
+  --sidebar-primary: hsl(120, 100%, 50%);
+  --sidebar-primary-foreground: hsl(0, 0%, 4%);
+  --sidebar-accent: hsl(120, 50%, 10%);
+  --sidebar-accent-foreground: hsl(120, 100%, 50%);
+  --sidebar-border: hsl(120, 50%, 30%);
+  --sidebar-ring: hsl(120, 100%, 50%);
+  --font-sans: 'Courier New', Monaco, Consolas, monospace;
+  --font-serif: Georgia, serif;
+  --font-mono: 'Courier New', Monaco, Consolas, monospace;
+  --radius: 0.375rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-mono antialiased bg-background text-foreground;
+  }
+}
+
+/* Terminal styling */
+.terminal-border {
+  border: 2px solid hsl(var(--primary));
+  box-shadow: var(--shadow-sm);
+}
+
+.terminal-glow {
+  text-shadow: 0 0 5px hsl(var(--primary));
+}
+
+.terminal-button {
+  transition: all 0.2s ease;
+  font-family: 'Courier New', Monaco, Consolas, monospace;
+}
+
+.terminal-button:hover {
+  background: hsl(var(--accent));
+  box-shadow: 0 0 5px hsl(var(--primary));
+}
+
+.chat-message {
+  border-left: 3px solid hsl(var(--muted));
+  background: linear-gradient(90deg, hsl(var(--accent) / 0.3) 0%, hsl(var(--background) / 0.8) 100%);
+}
+
+.form-input {
+  background: hsl(var(--background));
+  border: 1px solid hsl(var(--muted));
+  color: hsl(var(--foreground));
+}
+
+.form-input:focus {
+  border-color: hsl(var(--primary));
+  box-shadow: 0 0 5px hsl(var(--primary));
+  outline: none;
+}
+
+.ascii-art {
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.status-online { color: hsl(120, 100%, 50%); }
+.status-away { color: hsl(60, 100%, 50%); }
+.status-offline { color: hsl(0, 100%, 50%); }
+
+.blink {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.typing-cursor::after {
+  content: '█';
+  animation: blink 1s infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--primary));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.8);
+}

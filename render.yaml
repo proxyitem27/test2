@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: machine-rise-newsletter
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NODE_ENV
+        value: production
+    scaling:
+      minInstances: 1
+      maxInstances: 3

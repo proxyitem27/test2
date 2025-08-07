@@ -1,0 +1,24 @@
+{
+  "name": "machine-rise-newsletter",
+  "description": "A retro terminal-styled community newsletter machine with meetings, help requests, and CAPTCHA-protected chat functionality",
+  "keywords": ["nodejs", "express", "react", "newsletter", "terminal", "cyberpunk"],
+  "website": "https://github.com/proxyitem27/machinerisenewsmachine478",
+  "repository": "https://github.com/proxyitem27/machinerisenewsmachine478",
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "env": {
+    "NODE_ENV": {
+      "description": "Node environment",
+      "value": "production"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  }
+}
